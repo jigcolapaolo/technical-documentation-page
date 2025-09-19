@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JavaScript Documentation</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <nav id="navbar">
+    <header>JavaScript Docs</header>
+    <a href="#Introduction" class="nav-link">Introduction</a>
+    <a href="#Variables" class="nav-link">Variables</a>
+    <a href="#Functions" class="nav-link">Functions</a>
+    <a href="#Loops" class="nav-link">Loops</a>
+    <a href="#Arrays" class="nav-link">Arrays</a>
+  </nav>
+
+  <main id="main-doc">
+    <section class="main-section" id="Introduction">
+      <header>Introduction</header>
+      <p>JavaScript is a programming language used to make web pages interactive.</p>
+      <p>It runs in the browser and is one of the core technologies of the web.</p>
+      <p>Modern JavaScript is powerful and widely adopted.</p>
+      <p>You can use it for both frontend and backend development.</p>
+      <p>Its syntax is similar to other C-like languages.</p>
+      <p>Example of a simple alert:</p>
+      <code>alert("Hello World!");</code>
+    </section>
+
+    <section class="main-section" id="Variables">
+      <header>Variables</header>
+      <p>Variables store values that you can use later.</p>
+      <p>JavaScript has <code>var</code>, <code>let</code> and <code>const</code>.</p>
+      <p><code>let</code> and <code>const</code> are block scoped.</p>
+      <p><code>const</code> is for values that should not be reassigned.</p>
+      <p>Example:</p>
+      <code>let name = "Juan";</code>
+      <code>const pi = 3.14;</code>
+      <ul>
+        <li>Use <code>let</code> for reassignable variables</li>
+        <li>Use <code>const</code> for constants</li>
+        <li>Avoid <code>var</code> in modern JS</li>
+      </ul>
+    </section>
+
+    <section class="main-section" id="Functions">
+      <header>Functions</header>
+      <p>Functions are blocks of code you can reuse.</p>
+      <p>You can declare them in different ways.</p>
+      <p>Example of a classic function:</p>
+      <code>function greet(name) { return "Hello " + name; }</code>
+      <p>Example of an arrow function:</p>
+      <code>const greet = (name) =&gt; `Hello ${name}`;</code>
+      <ul>
+        <li>Functions improve reusability</li>
+        <li>They help keep code organized</li>
+        <li>They can return values</li>
+      </ul>
+    </section>
+
+    <section class="main-section" id="Loops">
+      <header>Loops</header>
+      <p>Loops repeat code multiple times.</p>
+      <p>Example of a for loop:</p>
+      <code>for (let i = 0; i &lt; 5; i++) { console.log(i); }</code>
+      <p>Example of a while loop:</p>
+      <code>let i = 0; while (i &lt; 5) { console.log(i); i++; }</code>
+      <ul>
+        <li>Use loops to iterate arrays</li>
+        <li>Use <code>forEach</code> for readability</li>
+      </ul>
+    </section>
+
+    <section class="main-section" id="Arrays">
+      <header>Arrays</header>
+      <p>Arrays store lists of data.</p>
+      <p>You can use methods like <code>push()</code> or <code>map()</code>.</p>
+      <p>Example:</p>
+      <code>let fruits = ["apple", "banana", "cherry"];</code>
+      <code>fruits.push("orange");</code>
+      <code>fruits.forEach(f =&gt; console.log(f));</code>
+      <ul>
+        <li>Arrays are zero-indexed</li>
+        <li>You can store any data type</li>
+        <li>They are mutable</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
